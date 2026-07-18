@@ -1,0 +1,1 @@
+joblib.dump(rf, "model.pkl")
